@@ -18,7 +18,9 @@ function editorWith(entries = {}) {
 
 test("skills are discoverable, loadable, and preserve existing definitions", () => {
   const skills = loadSkills();
-  assert.deepEqual(skills.map(({ id }) => id), ["olymp-architecture", "olymp-debugging", "olymp-implementation", "olymp-planning"]);
+  assert.deepEqual(skills.map(({ id }) => id), [
+    "olymp-architecture", "olymp-debugging", "olymp-implementation", "olymp-plan-execution", "olymp-planning",
+  ]);
   for (const skill of skills) {
     assert.equal(skill.name, skill.id);
     assert.ok(skill.description && skill.content);
@@ -28,7 +30,7 @@ test("skills are discoverable, loadable, and preserve existing definitions", () 
   const existing = { id: "olymp-debugging", content: "project override" };
   const entries = new Map([[existing.id, existing]]);
   applySkills({ get: (id) => entries.get(id), add: (skill) => entries.set(skill.id, skill) }, skills);
-  assert.equal(entries.size, 4);
+  assert.equal(entries.size, skills.length);
   assert.equal(entries.get(existing.id), existing);
   assert.equal(entries.get("olymp-planning").content, skills.find(({ id }) => id === "olymp-planning").content);
 });
@@ -153,7 +155,8 @@ test("setup registers and disposes transforms and hooks", async () => {
   } }, skill: { async transform(fn) {
     const skills = new Map();
     fn({ get: (id) => skills.get(id), add: (skill) => skills.set(skill.id, skill) });
-    assert.equal(skills.size, 4);
+    assert.equal(skills.size, loadSkills().length);
+    assert.ok(skills.has("olymp-plan-execution"));
     return { async dispose() { disposed.push("skills"); } };
   } }, tool: { async hook(name) {
     assert.equal(name, "execute.before");

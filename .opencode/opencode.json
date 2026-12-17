@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "ariadne": {
+      "model": "swissmon/gpt-6.2-sol#high"
+    },
+    "athene": {
+      "model": "swissmon/gpt-6.2-sol#medium"
+    },
+    "daidalos": {
+      "model": "swissmon/gpt-6.2-sol#medium"
+    },
+    "hermes": {
+      "model": "swissmon/gpt-6.1-terra#medium"
+    },
+    "metis": {
+      "model": "swissmon/gpt-6.2-sol#high"
+    },
+    "sphinx": {
+      "model": "swissmon/gpt-6.2-sol#medium"
+    },
+    "themis": {
+      "model": "swissmon/gpt-6.2-astra#high"
+    },
+  }
+}
