@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.0](https://github.com/tobias-at-noser/opencode-agents-of-olymp/compare/v0.2.0...v0.3.0) (2026-12-17)
+
+
+### Features
+
+* add plan execution skill ([ed7eabf](https://github.com/tobias-at-noser/opencode-agents-of-olymp/commit/ed7eabff3f8cbcc6817cbe157ce2afe86b2142a4))
+* add plan execution skill ([2c9e368](https://github.com/tobias-at-noser/opencode-agents-of-olymp/commit/2c9e368057cf7059b566c27f50564c6b4cc0638e))
+
+
+### Bug Fixes
+
+* lighten plan execution validation ([0133cef](https://github.com/tobias-at-noser/opencode-agents-of-olymp/commit/0133cefe2675498b802ac652826c26ea77b29b4c))
+
 ## [0.2.0](https://github.com/tobias-at-noser/opencode-agents-of-olymp/compare/v0.1.0...v0.2.0) (2026-11-19)
 
 
