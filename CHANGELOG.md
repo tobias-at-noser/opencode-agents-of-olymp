@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.0](https://github.com/tobias-at-noser/opencode-agents-of-olymp/compare/v0.3.0...v0.4.0) (2026-12-18)
+
+
+### Features
+
+* add project documentation skill ([139bfb0](https://github.com/tobias-at-noser/opencode-agents-of-olymp/commit/139bfb08c2e3168642dc3fb7b246ebac3728c44d))
+* add project documentation skill ([d23f16e](https://github.com/tobias-at-noser/opencode-agents-of-olymp/commit/d23f16e95369467794795ac41cb481335cb4393c))
+
 ## [0.3.0](https://github.com/tobias-at-noser/opencode-agents-of-olymp/compare/v0.2.0...v0.3.0) (2026-12-17)
 
 
