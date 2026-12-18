@@ -19,7 +19,7 @@ function editorWith(entries = {}) {
 test("skills are discoverable, loadable, and preserve existing definitions", () => {
   const skills = loadSkills();
   assert.deepEqual(skills.map(({ id }) => id), [
-    "olymp-architecture", "olymp-debugging", "olymp-implementation", "olymp-plan-execution", "olymp-planning",
+    "olymp-architecture", "olymp-debugging", "olymp-implementation", "olymp-plan-execution", "olymp-planning", "olymp-project-docs",
   ]);
   for (const skill of skills) {
     assert.equal(skill.name, skill.id);
